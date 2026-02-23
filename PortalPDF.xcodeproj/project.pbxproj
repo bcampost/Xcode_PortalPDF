@@ -10,9 +10,23 @@
 		DDE1BEDC2F4AC69300DAC04D /* PortalPDF.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PortalPDF.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		DDB030722F4AEAB900FA01A8 /* Exceptions for "PortalPDF" folder in "PortalPDF" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				"Untitled 2.swift",
+				Untitled.swift,
+			);
+			target = DDE1BEDB2F4AC69300DAC04D /* PortalPDF */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		DDE1BEDE2F4AC69300DAC04D /* PortalPDF */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				DDB030722F4AEAB900FA01A8 /* Exceptions for "PortalPDF" folder in "PortalPDF" target */,
+			);
 			path = PortalPDF;
 			sourceTree = "<group>";
 		};
